@@ -1,0 +1,1 @@
+const t={basic:"베이직 (10명 이하)",standard:"스탠다드 (30명 이하)",enterprise:"엔터프라이즈 (무제한)"},a={id:"org-001",name:"특별사법경찰관",maxUsers:30,plan:"standard",contractStart:"2025-01-01",contractEnd:"2025-12-31",createdAt:new Date().toISOString()};export{a as M,t as P};
